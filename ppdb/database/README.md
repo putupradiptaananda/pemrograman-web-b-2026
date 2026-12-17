@@ -1,4 +1,4 @@
-# Tugas ke 7 - Database PPDB SMK NUSANTARA
+# Tugas ke 8 - Database PPDB SMK NUSANTARA
 
 ## Deskripsi
 

@@ -1,4 +1,4 @@
-# Tugas ke 6
+# Tugas ke 7
 
 ## News Hub
 
